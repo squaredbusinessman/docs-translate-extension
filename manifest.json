@@ -1,0 +1,42 @@
+{
+  "manifest_version": 3,
+  "name": "Docs RU Translator",
+  "version": "0.1.0",
+  "description": "Translates technical documentation pages into Russian while keeping code examples intact.",
+  "permissions": [
+    "activeTab",
+    "contextMenus",
+    "storage"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "src/background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_popup": "src/popup.html",
+    "default_title": "Docs RU Translator"
+  },
+  "options_page": "src/options.html",
+  "content_scripts": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "src/content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "commands": {
+    "translate-page": {
+      "suggested_key": {
+        "default": "Alt+Shift+R"
+      },
+      "description": "Translate the current documentation page to Russian"
+    }
+  }
+}

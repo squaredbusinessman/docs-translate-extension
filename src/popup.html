@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Docs RU Translator</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main class="popup">
+      <header class="header">
+        <div>
+          <h1>Docs RU</h1>
+          <p>Перевод технической документации</p>
+        </div>
+      </header>
+
+      <section class="actions" aria-label="Действия">
+        <button id="translate" class="primary" type="button">Перевести страницу</button>
+        <button id="restore" type="button">Вернуть оригинал</button>
+      </section>
+
+      <p id="status" class="status" role="status">Готово к работе.</p>
+
+      <footer class="footer">
+        <button id="options" class="link" type="button">Настройки</button>
+      </footer>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>
